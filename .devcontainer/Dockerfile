@@ -23,7 +23,7 @@ RUN apt-get update \
     build-essential \
     python-is-python3 \
     python3-pip \ 
-    python3.12-venv \
+    python3-venv \
     # GUI / OpenGL dependencies
     libgl1 \
     libgl1-mesa-dri \
