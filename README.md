@@ -94,4 +94,7 @@ The following extensions are installed inside the container:
    ```bash
    xhost +local:docker
    ```
-3. Rebuild and reopen the container
+3. Rebuild and reopen the container  
+
+## Credits
+Thanks for technical support and guidance goes to https://github.com/TomasMerva
